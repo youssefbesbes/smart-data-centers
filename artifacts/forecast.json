@@ -1,0 +1,41 @@
+{
+  "task": "one-minute-ahead simulator state forecast",
+  "model": "linear least squares",
+  "config_hash": "f493720567d8",
+  "features": [
+    "intercept",
+    "temperature_c",
+    "cpu_pct",
+    "cooling_intensity",
+    "ambient_c",
+    "neighbour_mean_c"
+  ],
+  "coefficients": [
+    0.002308912628361468,
+    0.9904079949669141,
+    0.012894185319059958,
+    -1.0115775080971807,
+    0.05079607782395237,
+    -0.04147536477864621
+  ],
+  "train_seeds": [
+    42,
+    43,
+    44
+  ],
+  "calibration_seed": 45,
+  "test_seed": 46,
+  "train_samples": 19332,
+  "test_samples": 6444,
+  "model_scores": {
+    "mae_c": 0.07840883773520722,
+    "rmse_c": 0.09898641006893713
+  },
+  "persistence_scores": {
+    "mae_c": 0.13345429857231542,
+    "rmse_c": 0.19600506420493044
+  },
+  "calibration_absolute_residual_q95_c": 0.20030372223743598,
+  "test_interval_coverage_pct": 95.31346989447547,
+  "limitation": "Synthetic true-state inputs; coverage is empirical, not a safety guarantee. Validate on real sensor data before operational use."
+}

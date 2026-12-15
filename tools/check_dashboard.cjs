@@ -1,0 +1,37 @@
+// UI smoke checks and screenshots. Requires Playwright and a running local server.
+const fs = require('node:fs');
+const path = require('node:path');
+const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
+(async () => {
+ const browser = await chromium.launch({headless:true, executablePath:process.env.BROWSER_PATH || undefined});
+ const page = await browser.newPage({viewport:{width:1600,height:1100},deviceScaleFactor:1});
+ const errors=[];
+ page.on('pageerror', e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:8765');
+ await page.locator('#history option').nth(1).waitFor({state:'attached'});
+ await page.locator('#history').selectOption({index:1});
+ await page.locator('#lab-results').waitFor({state:'visible'});
+ await page.locator('#comparison-table tbody tr').first().waitFor();
+ await page.screenshot({path:'docs/assets/dashboard-lab.png',fullPage:true});
+ await page.locator('[data-scenario="normal"]').click();
+ await page.locator('#server-select').selectOption('1');
+ await page.locator('#time-range').fill('120');
+ await page.locator('#time-range').dispatchEvent('input');
+ await page.locator('[data-view="devices"]').click();
+ await page.locator('#device-form [name="device_id"]').fill('ui-check');
+ await page.locator('#device-form [name="location"]').fill('UI test bench');
+ await page.locator('#device-form button').click();
+ await page.waitForFunction(()=>document.querySelector('#device-table').textContent.includes('ui-check'));
+ await page.locator('[data-view="live"]').click();
+ await page.locator('#live-table').waitFor();
+ await page.screenshot({path:'docs/assets/dashboard-live.png',fullPage:true});
+ await page.locator('[data-view="incidents"]').click();
+ await page.screenshot({path:'docs/assets/dashboard-incidents.png',fullPage:true});
+ await page.setViewportSize({width:390,height:844});
+ await page.locator('[data-view="lab"]').click();
+ await page.screenshot({path:'runtime/dashboard-mobile.png',fullPage:true});
+ const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth);
+ if(errors.length || overflow) throw Error(JSON.stringify({errors,mobileOverflow:overflow}));
+ console.log('UI passed: history, filters, slider, registration, navigation, mobile width; no JS exceptions.');
+ await browser.close();
+})().catch(e=>{console.error(e); process.exit(1)});

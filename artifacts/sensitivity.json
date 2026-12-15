@@ -1,0 +1,2081 @@
+[
+  {
+    "case": "reference",
+    "config": {
+      "duration_min": 180,
+      "sampling_min": 3,
+      "ambient_c": 22.0,
+      "warning_c": 35.0,
+      "critical_c": 45.0,
+      "stop_c": 33.0,
+      "cooling_c_per_min": 1.0,
+      "cooling_kw": 3.5,
+      "topology": "shared",
+      "predictive_horizon_min": 10.0,
+      "ambient_rise_c": 0.0,
+      "coupling": 0.01,
+      "seed": 42,
+      "failure_start_min": -1,
+      "failure_duration_min": 20,
+      "sensor_dropout_probability": 0.0,
+      "sensor_spike_probability": 0.0,
+      "network_delay_min": 0,
+      "sustained_seconds": 30,
+      "stale_seconds": 30
+    },
+    "config_hash": "f493720567d8",
+    "seed_count": 5,
+    "summary": [
+      {
+        "scenario": "critical",
+        "strategy": "none",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 48.0806,
+            "std": 0.2964,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 204.0,
+            "std": 5.0498,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 295.7886,
+            "std": 28.2008,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 62.2224,
+            "std": 0.9353,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 68.0,
+            "std": 2.0,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 6.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "starts": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 0.0
+      },
+      {
+        "scenario": "critical",
+        "strategy": "reactive",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 45.242,
+            "std": 0.1663,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 3.4,
+            "std": 0.8944,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 0.509,
+            "std": 0.3269,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 99.3702,
+            "std": 0.1659,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 1.8,
+            "std": 0.4472,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 8.0,
+            "std": 0.7071,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 41.4,
+            "std": 8.0498,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 41.4,
+            "std": 8.0498,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 2.415,
+            "std": 0.4696,
+            "count": 5
+          },
+          "starts": {
+            "mean": 1.8,
+            "std": 0.4472,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": 26.0,
+            "std": 1.0,
+            "count": 5
+          }
+        },
+        "paired_critical_reduction_mean": 200.6
+      },
+      {
+        "scenario": "critical",
+        "strategy": "anticipatory",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 41.9438,
+            "std": 0.3353,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 11.0,
+            "std": 0.7071,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 56.4,
+            "std": 1.3416,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 56.4,
+            "std": 1.3416,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 3.29,
+            "std": 0.0783,
+            "count": 5
+          },
+          "starts": {
+            "mean": 3.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 204.0
+      },
+      {
+        "scenario": "critical",
+        "strategy": "proportional",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 38.9974,
+            "std": 0.1035,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 3.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 165.0,
+            "std": 5.6125,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 52.6946,
+            "std": 0.5226,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 3.0739,
+            "std": 0.0305,
+            "count": 5
+          },
+          "starts": {
+            "mean": 1.4,
+            "std": 0.5477,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 204.0
+      }
+    ]
+  },
+  {
+    "case": "independent",
+    "config": {
+      "duration_min": 180,
+      "sampling_min": 3,
+      "ambient_c": 22.0,
+      "warning_c": 35.0,
+      "critical_c": 45.0,
+      "stop_c": 33.0,
+      "cooling_c_per_min": 1.0,
+      "cooling_kw": 3.5,
+      "topology": "independent",
+      "predictive_horizon_min": 10.0,
+      "ambient_rise_c": 0.0,
+      "coupling": 0.01,
+      "seed": 42,
+      "failure_start_min": -1,
+      "failure_duration_min": 20,
+      "sensor_dropout_probability": 0.0,
+      "sensor_spike_probability": 0.0,
+      "network_delay_min": 0,
+      "sustained_seconds": 30,
+      "stale_seconds": 30
+    },
+    "config_hash": "2c66fcb1b234",
+    "seed_count": 5,
+    "summary": [
+      {
+        "scenario": "critical",
+        "strategy": "none",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 48.0806,
+            "std": 0.2964,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 204.0,
+            "std": 5.0498,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 295.7886,
+            "std": 28.2008,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 62.2224,
+            "std": 0.9353,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 68.0,
+            "std": 2.0,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 6.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "starts": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 0.0
+      },
+      {
+        "scenario": "critical",
+        "strategy": "reactive",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 45.4474,
+            "std": 0.1236,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 7.6,
+            "std": 2.4083,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 1.4532,
+            "std": 0.6668,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 98.5926,
+            "std": 0.446,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 3.6,
+            "std": 0.8944,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 9.2,
+            "std": 1.3038,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 83.4,
+            "std": 16.7571,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 83.4,
+            "std": 16.7571,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 4.865,
+            "std": 0.9775,
+            "count": 5
+          },
+          "starts": {
+            "mean": 3.6,
+            "std": 0.8944,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": 28.5,
+            "std": 1.291,
+            "count": 4
+          }
+        },
+        "paired_critical_reduction_mean": 196.4
+      },
+      {
+        "scenario": "critical",
+        "strategy": "anticipatory",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 43.8916,
+            "std": 0.8491,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 10.2,
+            "std": 1.0954,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 141.0,
+            "std": 13.0767,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 141.0,
+            "std": 13.0767,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 8.225,
+            "std": 0.7628,
+            "count": 5
+          },
+          "starts": {
+            "mean": 7.8,
+            "std": 0.8367,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 204.0
+      },
+      {
+        "scenario": "critical",
+        "strategy": "proportional",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 39.0342,
+            "std": 0.1041,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 3.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 453.6,
+            "std": 6.5038,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 145.4012,
+            "std": 1.3097,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 8.4817,
+            "std": 0.0764,
+            "count": 5
+          },
+          "starts": {
+            "mean": 3.8,
+            "std": 0.8367,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 204.0
+      }
+    ]
+  },
+  {
+    "case": "sampling_1min",
+    "config": {
+      "duration_min": 180,
+      "sampling_min": 1,
+      "ambient_c": 22.0,
+      "warning_c": 35.0,
+      "critical_c": 45.0,
+      "stop_c": 33.0,
+      "cooling_c_per_min": 1.0,
+      "cooling_kw": 3.5,
+      "topology": "shared",
+      "predictive_horizon_min": 10.0,
+      "ambient_rise_c": 0.0,
+      "coupling": 0.01,
+      "seed": 42,
+      "failure_start_min": -1,
+      "failure_duration_min": 20,
+      "sensor_dropout_probability": 0.0,
+      "sensor_spike_probability": 0.0,
+      "network_delay_min": 0,
+      "sustained_seconds": 30,
+      "stale_seconds": 30
+    },
+    "config_hash": "418fef56334e",
+    "seed_count": 5,
+    "summary": [
+      {
+        "scenario": "critical",
+        "strategy": "none",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 48.0806,
+            "std": 0.2964,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 204.0,
+            "std": 5.0498,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 295.7886,
+            "std": 28.2008,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 62.2224,
+            "std": 0.9353,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 204.0,
+            "std": 5.0498,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 6.2,
+            "std": 0.4472,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "starts": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 0.0
+      },
+      {
+        "scenario": "critical",
+        "strategy": "reactive",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 45.1084,
+            "std": 0.0312,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 2.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 0.177,
+            "std": 0.0673,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 99.63,
+            "std": 0.0,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 2.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 10.0,
+            "std": 1.4142,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 43.0,
+            "std": 1.2247,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 43.0,
+            "std": 1.2247,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 2.5083,
+            "std": 0.0714,
+            "count": 5
+          },
+          "starts": {
+            "mean": 2.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": 25.4,
+            "std": 0.5477,
+            "count": 5
+          }
+        },
+        "paired_critical_reduction_mean": 202.0
+      },
+      {
+        "scenario": "critical",
+        "strategy": "anticipatory",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 41.616,
+            "std": 0.2559,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 12.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 55.0,
+            "std": 1.8708,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 55.0,
+            "std": 1.8708,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 3.2083,
+            "std": 0.1091,
+            "count": 5
+          },
+          "starts": {
+            "mean": 3.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 204.0
+      },
+      {
+        "scenario": "critical",
+        "strategy": "proportional",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 38.9774,
+            "std": 0.096,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 3.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 166.2,
+            "std": 4.6043,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 52.7048,
+            "std": 0.5216,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 3.0744,
+            "std": 0.0304,
+            "count": 5
+          },
+          "starts": {
+            "mean": 1.8,
+            "std": 0.4472,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 204.0
+      }
+    ]
+  },
+  {
+    "case": "sampling_5min",
+    "config": {
+      "duration_min": 180,
+      "sampling_min": 5,
+      "ambient_c": 22.0,
+      "warning_c": 35.0,
+      "critical_c": 45.0,
+      "stop_c": 33.0,
+      "cooling_c_per_min": 1.0,
+      "cooling_kw": 3.5,
+      "topology": "shared",
+      "predictive_horizon_min": 10.0,
+      "ambient_rise_c": 0.0,
+      "coupling": 0.01,
+      "seed": 42,
+      "failure_start_min": -1,
+      "failure_duration_min": 20,
+      "sensor_dropout_probability": 0.0,
+      "sensor_spike_probability": 0.0,
+      "network_delay_min": 0,
+      "sustained_seconds": 30,
+      "stale_seconds": 30
+    },
+    "config_hash": "cd3233960e70",
+    "seed_count": 5,
+    "summary": [
+      {
+        "scenario": "critical",
+        "strategy": "none",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 48.0806,
+            "std": 0.2964,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 204.0,
+            "std": 5.0498,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 295.7886,
+            "std": 28.2008,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 62.2224,
+            "std": 0.9353,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 40.6,
+            "std": 0.8944,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 6.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "starts": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 0.0
+      },
+      {
+        "scenario": "critical",
+        "strategy": "reactive",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 45.3876,
+            "std": 0.1412,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 5.2,
+            "std": 1.3038,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 1.167,
+            "std": 0.5044,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 99.037,
+            "std": 0.2412,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 1.8,
+            "std": 0.4472,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 7.8,
+            "std": 0.4472,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 43.0,
+            "std": 7.5829,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 43.0,
+            "std": 7.5829,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 2.5083,
+            "std": 0.4423,
+            "count": 5
+          },
+          "starts": {
+            "mean": 1.8,
+            "std": 0.4472,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": 27.4,
+            "std": 1.6733,
+            "count": 5
+          }
+        },
+        "paired_critical_reduction_mean": 198.8
+      },
+      {
+        "scenario": "critical",
+        "strategy": "anticipatory",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 42.3392,
+            "std": 0.1279,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 9.8,
+            "std": 1.3038,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 59.0,
+            "std": 2.2361,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 59.0,
+            "std": 2.2361,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 3.4417,
+            "std": 0.1305,
+            "count": 5
+          },
+          "starts": {
+            "mean": 3.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 204.0
+      },
+      {
+        "scenario": "critical",
+        "strategy": "proportional",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 39.0154,
+            "std": 0.1106,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 3.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 163.0,
+            "std": 4.4721,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 52.6924,
+            "std": 0.5596,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 3.0737,
+            "std": 0.0326,
+            "count": 5
+          },
+          "starts": {
+            "mean": 1.2,
+            "std": 0.4472,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 204.0
+      }
+    ]
+  },
+  {
+    "case": "ambient_rise_5C",
+    "config": {
+      "duration_min": 180,
+      "sampling_min": 3,
+      "ambient_c": 22.0,
+      "warning_c": 35.0,
+      "critical_c": 45.0,
+      "stop_c": 33.0,
+      "cooling_c_per_min": 1.0,
+      "cooling_kw": 3.5,
+      "topology": "shared",
+      "predictive_horizon_min": 10.0,
+      "ambient_rise_c": 5,
+      "coupling": 0.01,
+      "seed": 42,
+      "failure_start_min": -1,
+      "failure_duration_min": 20,
+      "sensor_dropout_probability": 0.0,
+      "sensor_spike_probability": 0.0,
+      "network_delay_min": 0,
+      "sustained_seconds": 30,
+      "stale_seconds": 30
+    },
+    "config_hash": "1553c6055954",
+    "seed_count": 5,
+    "summary": [
+      {
+        "scenario": "critical",
+        "strategy": "none",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 51.4082,
+            "std": 0.4261,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 280.8,
+            "std": 2.2804,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 979.0156,
+            "std": 31.2665,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 48.0002,
+            "std": 0.4223,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 93.4,
+            "std": 0.5477,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 6.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "starts": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 0.0
+      },
+      {
+        "scenario": "critical",
+        "strategy": "reactive",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 45.6878,
+            "std": 0.2761,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 5.2,
+            "std": 2.2804,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 1.772,
+            "std": 1.2134,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 99.037,
+            "std": 0.4219,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 2.4,
+            "std": 0.5477,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 11.4,
+            "std": 0.5477,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 64.8,
+            "std": 1.6432,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 64.8,
+            "std": 1.6432,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 3.78,
+            "std": 0.0959,
+            "count": 5
+          },
+          "starts": {
+            "mean": 2.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": 38.8,
+            "std": 1.3038,
+            "count": 5
+          }
+        },
+        "paired_critical_reduction_mean": 275.6
+      },
+      {
+        "scenario": "critical",
+        "strategy": "anticipatory",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 41.8806,
+            "std": 0.2467,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 10.8,
+            "std": 1.3038,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 76.8,
+            "std": 3.4205,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 76.8,
+            "std": 3.4205,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 4.48,
+            "std": 0.1995,
+            "count": 5
+          },
+          "starts": {
+            "mean": 2.8,
+            "std": 0.4472,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 280.8
+      },
+      {
+        "scenario": "critical",
+        "strategy": "proportional",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 40.2514,
+            "std": 0.2046,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 3.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 168.0,
+            "std": 4.2426,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 65.4854,
+            "std": 0.5304,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 3.82,
+            "std": 0.031,
+            "count": 5
+          },
+          "starts": {
+            "mean": 1.6,
+            "std": 0.8944,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 280.8
+      }
+    ]
+  },
+  {
+    "case": "cooling_failure_60_80",
+    "config": {
+      "duration_min": 180,
+      "sampling_min": 3,
+      "ambient_c": 22.0,
+      "warning_c": 35.0,
+      "critical_c": 45.0,
+      "stop_c": 33.0,
+      "cooling_c_per_min": 1.0,
+      "cooling_kw": 3.5,
+      "topology": "shared",
+      "predictive_horizon_min": 10.0,
+      "ambient_rise_c": 0.0,
+      "coupling": 0.01,
+      "seed": 42,
+      "failure_start_min": 60,
+      "failure_duration_min": 20,
+      "sensor_dropout_probability": 0.0,
+      "sensor_spike_probability": 0.0,
+      "network_delay_min": 0,
+      "sustained_seconds": 30,
+      "stale_seconds": 30
+    },
+    "config_hash": "7e4dc2e460ee",
+    "seed_count": 5,
+    "summary": [
+      {
+        "scenario": "critical",
+        "strategy": "none",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 48.0806,
+            "std": 0.2964,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 204.0,
+            "std": 5.0498,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 295.7886,
+            "std": 28.2008,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 62.2224,
+            "std": 0.9353,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 68.0,
+            "std": 2.0,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 6.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "starts": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 0.0
+      },
+      {
+        "scenario": "critical",
+        "strategy": "reactive",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 45.3312,
+            "std": 0.2116,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 4.4,
+            "std": 1.1402,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 0.9294,
+            "std": 0.7923,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 99.185,
+            "std": 0.2109,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 1.8,
+            "std": 0.4472,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 8.0,
+            "std": 0.7071,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 41.2,
+            "std": 8.0125,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 41.2,
+            "std": 8.0125,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 2.4033,
+            "std": 0.4674,
+            "count": 5
+          },
+          "starts": {
+            "mean": 1.8,
+            "std": 0.4472,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": 27.0,
+            "std": 0.7071,
+            "count": 5
+          }
+        },
+        "paired_critical_reduction_mean": 199.6
+      },
+      {
+        "scenario": "critical",
+        "strategy": "anticipatory",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 45.2328,
+            "std": 0.2048,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 1.8,
+            "std": 1.3038,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 0.4104,
+            "std": 0.4127,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 99.6666,
+            "std": 0.2417,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 0.4,
+            "std": 0.5477,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 9.4,
+            "std": 0.5477,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 46.6,
+            "std": 2.51,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 46.6,
+            "std": 2.51,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 2.7183,
+            "std": 0.1464,
+            "count": 5
+          },
+          "starts": {
+            "mean": 2.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": 26.75,
+            "std": 0.9574,
+            "count": 4
+          }
+        },
+        "paired_critical_reduction_mean": 202.2
+      },
+      {
+        "scenario": "critical",
+        "strategy": "proportional",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 44.0958,
+            "std": 0.1905,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 3.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 145.0,
+            "std": 5.6125,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 47.7488,
+            "std": 0.4852,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 2.7853,
+            "std": 0.0283,
+            "count": 5
+          },
+          "starts": {
+            "mean": 2.4,
+            "std": 0.5477,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 204.0
+      }
+    ]
+  },
+  {
+    "case": "sensor_faults",
+    "config": {
+      "duration_min": 180,
+      "sampling_min": 3,
+      "ambient_c": 22.0,
+      "warning_c": 35.0,
+      "critical_c": 45.0,
+      "stop_c": 33.0,
+      "cooling_c_per_min": 1.0,
+      "cooling_kw": 3.5,
+      "topology": "shared",
+      "predictive_horizon_min": 10.0,
+      "ambient_rise_c": 0.0,
+      "coupling": 0.01,
+      "seed": 42,
+      "failure_start_min": -1,
+      "failure_duration_min": 20,
+      "sensor_dropout_probability": 0.15,
+      "sensor_spike_probability": 0.05,
+      "network_delay_min": 3,
+      "sustained_seconds": 30,
+      "stale_seconds": 30
+    },
+    "config_hash": "20e04eddd9f1",
+    "seed_count": 5,
+    "summary": [
+      {
+        "scenario": "critical",
+        "strategy": "none",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 48.0806,
+            "std": 0.2964,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 204.0,
+            "std": 5.0498,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 295.7886,
+            "std": 28.2008,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 62.2224,
+            "std": 0.9353,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 53.4,
+            "std": 2.0736,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 37.2,
+            "std": 2.9496,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 6.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "starts": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 0.0
+      },
+      {
+        "scenario": "critical",
+        "strategy": "reactive",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 44.7434,
+            "std": 1.3744,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 3.4,
+            "std": 3.1305,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 1.369,
+            "std": 1.3675,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 99.3704,
+            "std": 0.5797,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 1.0,
+            "std": 1.2247,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 37.2,
+            "std": 2.9496,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 7.2,
+            "std": 1.0954,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 67.8,
+            "std": 10.0846,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 67.8,
+            "std": 10.0846,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 3.955,
+            "std": 0.5883,
+            "count": 5
+          },
+          "starts": {
+            "mean": 4.6,
+            "std": 1.3416,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": 23.3333,
+            "std": 4.1633,
+            "count": 3
+          }
+        },
+        "paired_critical_reduction_mean": 200.6
+      },
+      {
+        "scenario": "critical",
+        "strategy": "anticipatory",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 41.8584,
+            "std": 0.5312,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 37.2,
+            "std": 2.9496,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 7.6,
+            "std": 1.8166,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 74.4,
+            "std": 7.1624,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 74.4,
+            "std": 7.1624,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 4.34,
+            "std": 0.4178,
+            "count": 5
+          },
+          "starts": {
+            "mean": 5.2,
+            "std": 1.4832,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 204.0
+      },
+      {
+        "scenario": "critical",
+        "strategy": "proportional",
+        "metrics": {
+          "max_temperature_c": {
+            "mean": 39.0204,
+            "std": 0.2142,
+            "count": 5
+          },
+          "critical_server_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "critical_degree_min": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "thermal_availability_pct": {
+            "mean": 100.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "observed_critical_samples": {
+            "mean": 0.0,
+            "std": 0.0,
+            "count": 5
+          },
+          "invalid_or_missing_samples": {
+            "mean": 37.2,
+            "std": 2.9496,
+            "count": 5
+          },
+          "escalations": {
+            "mean": 5.8,
+            "std": 2.1679,
+            "count": 5
+          },
+          "cooling_unit_min": {
+            "mean": 139.8,
+            "std": 4.5497,
+            "count": 5
+          },
+          "cooling_equivalent_full_power_min": {
+            "mean": 61.6194,
+            "std": 4.3046,
+            "count": 5
+          },
+          "energy_kwh": {
+            "mean": 3.5944,
+            "std": 0.2511,
+            "count": 5
+          },
+          "starts": {
+            "mean": 2.4,
+            "std": 0.5477,
+            "count": 5
+          },
+          "recovery_min": {
+            "mean": null,
+            "std": 0.0,
+            "count": 0
+          }
+        },
+        "paired_critical_reduction_mean": 204.0
+      }
+    ]
+  }
+]

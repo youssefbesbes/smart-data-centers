@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-dc"
+version = "2.0.0"
+description = "Local-first thermal monitoring, incident tracking and reproducible cooling experiments for server rooms."
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3"]
+
+[project.optional-dependencies]
+mqtt = ["paho-mqtt>=2.1,<3"]
+documents = ["reportlab>=4,<5", "pypdf>=5,<7", "Pillow>=10,<13"]
+
+[project.scripts]
+smart-dc = "smart_dc.cli:main"
+
+[tool.setuptools.package-data]
+smart_dc = ["web/*"]
+
+[tool.setuptools.packages.find]
+include = ["smart_dc*"]

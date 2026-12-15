@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+runtime/
+*.sqlite*
+firmware/secrets.h
+build/
+dist/
+tmp/

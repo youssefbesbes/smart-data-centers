@@ -1,0 +1,14 @@
+{
+  "duration_min": 180,
+  "sampling_min": 3,
+  "ambient_c": 22.0,
+  "warning_c": 35.0,
+  "critical_c": 45.0,
+  "stop_c": 33.0,
+  "topology": "shared",
+  "cooling_c_per_min": 1.0,
+  "cooling_kw": 3.5,
+  "seed": 42,
+  "sustained_seconds": 30,
+  "stale_seconds": 30
+}

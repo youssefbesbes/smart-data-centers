@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SMART DC — Thermal operations</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<aside>
+  <a class="brand" href="/"><span class="brand-symbol">DC</span><span>SMART DC<small>Thermal operations</small></span></a>
+  <nav aria-label="Main navigation"><button class="nav active" data-view="lab">Simulation lab</button><button class="nav" data-view="live">Live monitoring</button><button class="nav" data-view="incidents">Incidents</button><button class="nav" data-view="devices">Devices</button></nav>
+  <div class="aside-bottom"><span class="status-dot"></span> Local workspace<small id="version">Connecting…</small></div>
+</aside>
+<main>
+  <header><div><span class="eyebrow">SMART DC / WORKSPACE</span><h1 id="page-title">Simulation lab</h1><p id="page-description">Compare cooling strategies under the same thermal conditions.</p></div><div class="header-side"><span id="connection">Connecting</span><span class="pill" id="mode-label">Simulated data</span></div></header>
+  <div id="message" role="status" aria-live="polite"></div>
+  <section class="view" id="view-lab">
+    <div class="lab-grid"><form class="panel config" id="experiment-form">
+      <h2>Experiment settings</h2>
+      <label>Cooling topology<select name="topology"><option value="shared">One shared unit</option><option value="independent">Three independent units</option></select></label>
+      <div class="fields"><label>Duration · min<input name="duration_min" type="number" value="180" min="15" max="1440" required></label><label>Read every · min<input name="sampling_min" type="number" value="3" min="1" max="30" required></label></div>
+      <div class="fields"><label>Warning · °C<input name="warning_c" type="number" value="35" step="0.1" required></label><label>Critical · °C<input name="critical_c" type="number" value="45" step="0.1" required></label></div>
+      <div class="fields"><label>Stop cooling · °C<input name="stop_c" type="number" value="33" step="0.1" required></label><label>Power per unit · kW<input name="cooling_kw" type="number" value="3.5" min="0.1" max="50" step="0.1" required></label></div>
+      <label>Paired seeds<input name="seeds" type="number" value="5" min="1" max="10" required></label>
+      <details><summary>Faults and environment</summary><div class="fields"><label>Ambient · °C<input name="ambient_c" type="number" value="22" min="-20" max="60"></label><label>Ambient rise · °C<input name="ambient_rise_c" type="number" value="0" min="-20" max="30"></label></div><div class="fields"><label>Failure starts · min<input name="failure_start_min" type="number" value="-1" min="-1"></label><label>Failure lasts · min<input name="failure_duration_min" type="number" value="20" min="0"></label></div><div class="fields"><label>Dropout probability<input name="sensor_dropout_probability" type="number" value="0" min="0" max="0.8" step="0.05"></label><label>Spike probability<input name="sensor_spike_probability" type="number" value="0" min="0" max="0.8" step="0.05"></label></div><label>Network delay · min<input name="network_delay_min" type="number" value="0" min="0" max="30"></label><p class="hint">A failure start of −1 disables the cooling failure. Controller fail-safe requests cooling when sensor data becomes stale.</p></details>
+      <button class="primary" type="submit" id="run-button">Run paired experiment <span>↗</span></button><p class="hint">All four strategies receive identical load and noise for each seed. Thresholds are experimental assumptions.</p>
+    </form>
+    <div class="results"><div class="toolbar"><div class="tabs" id="scenarios"><button class="selected" data-scenario="critical">Critical</button><button data-scenario="progressive">Progressive</button><button data-scenario="normal">Normal</button></div><select id="history" aria-label="Saved experiment"><option value="">Saved experiments</option></select></div>
+      <div id="empty-lab" class="panel empty"><div class="empty-icon">↗</div><h2>Build the evidence.</h2><p>Run an experiment to compare exposure, energy and recovery across four control strategies.</p></div>
+      <div id="lab-results" hidden><div class="metrics" id="metrics"></div><article class="panel chart-panel"><div class="panel-heading"><div><h2>Temperature trajectory</h2><p id="trajectory-caption">Paired comparison</p></div><label class="inline-label">Server<select id="server-select"><option value="3">Server 3</option><option value="2">Server 2</option><option value="1">Server 1</option></select></label></div><div class="legend"><span class="none">No cooling</span><span class="reactive">Reactive</span><span class="anticipatory">Anticipatory</span><span class="proportional">Proportional</span></div><div class="canvas-wrap"><canvas id="temperature-chart" aria-label="Temperature comparison chart" role="img"></canvas><output class="chart-tip" id="chart-tip" hidden></output></div><label class="range-label">Inspect up to minute <output id="range-output">180</output><input id="time-range" type="range" min="5" max="180" value="180"></label></article>
+      <article class="panel"><div class="panel-heading"><div><h2>Strategy comparison</h2><p>Mean ± sample standard deviation across paired seeds</p></div><div class="download-links"><a id="export-json" href="#">JSON</a><a id="export-csv" href="#">CSV</a></div></div><div class="table-wrap"><table id="comparison-table"></table></div><p class="hint" id="experiment-meta"></p></article><div class="insight" id="insight"></div></div>
+    </div></div>
+  </section>
+  <section class="view" id="view-live" hidden><div class="toolbar"><div><h2>Sensor telemetry</h2><p>Updates every five seconds while this page is open.</p></div><div class="fields"><select id="live-device" aria-label="Filter device"><option value="">All devices</option></select><select id="live-hours" aria-label="Time range"><option value="1">Last hour</option><option value="6" selected>Last 6 hours</option><option value="24">Last 24 hours</option><option value="168">Last 7 days</option></select></div></div><div id="live-metrics" class="metrics"></div><article class="panel chart-panel"><h2>Temperature history · °C</h2><canvas id="live-chart" aria-label="Live temperature chart" role="img"></canvas><p class="hint" id="live-caption"></p></article><article class="panel"><h2>Latest readings</h2><div class="table-wrap"><table id="live-table"></table></div></article></section>
+  <section class="view" id="view-incidents" hidden><div class="toolbar"><div><h2>Incident history</h2><p>Persistent opening, acknowledgement and recovery events.</p></div><label class="inline-label">Operator<input id="operator" placeholder="Your name" maxlength="80"></label></div><article class="panel"><div class="table-wrap"><table id="incident-table"></table></div></article><article class="panel"><h2>Event timeline</h2><div class="table-wrap"><table id="event-table"></table></div></article></section>
+  <section class="view" id="view-devices" hidden><div class="device-grid"><form class="panel" id="device-form"><h2>Register an expected device</h2><p>Missing telemetry is detected even before the first reading arrives.</p><label>Device ID<input name="device_id" placeholder="rack-a-01" pattern="[A-Za-z0-9_-]{1,64}" maxlength="64" required></label><label>Location<input name="location" placeholder="Rack A · inlet" maxlength="120" required></label><button class="primary" type="submit">Register device</button></form><article class="panel"><h2>Collection contract</h2><p>Publish one validated JSON message to <code>smartdc/&lt;device_id&gt;/telemetry</code>. The collector authenticates to your broker and persists accepted readings.</p><pre>{
+  "device_id": "rack-a-01",
+  "message_id": "boot123-1",
+  "timestamp": "2026-12-14T12:00:00Z",
+  "temperature_c": 28.5,
+  "cpu_pct": null,
+  "source": "device"
+}</pre><p class="hint">CPU load comes from a host agent. Example values are illustrative. Follow the setup guide for credentials and device clock synchronisation.</p></article></div><article class="panel"><h2>Device registry</h2><div class="table-wrap"><table id="device-table"></table></div></article></section>
+  <footer>SMART DC 2.0 <span>Monitoring and experimental cooling control</span><span>ISG Tunis</span></footer>
+</main>
+</body></html>

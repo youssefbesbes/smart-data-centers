@@ -1,0 +1,6 @@
+{
+  "name": "smart-dc",
+  "description": "IoT thermal monitoring for server rooms: interactive dashboards, persistent incidents, ESP32/MQTT integration and reproducible cooling experiments.",
+  "visibility": "private",
+  "topics": ["iot", "esp32", "mqtt", "python", "monitoring", "thermal-management", "simulation", "isg-tunis"]
+}
